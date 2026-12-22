@@ -24,9 +24,9 @@ This manual serves as a comprehensive, practical guide to foundational data scie
 
 > [!IMPORTANT]
 > **To access the manual without viewing errors:**
-> Do not rely on GitHub's built-in PDF preview, as large PDF documents often fail to render in browser embeds.
+> GitHub's built-in preview can often fail to render large PDF documents directly. For the best reading experience, please download the PDF or open it directly in your browser.
 > 
-> 👉 [**Download Lab Manual PDF Directly**](./lab_manual_v13.pdf) *(Right-click and select "Save link as...")*  
+> 👉 [**Download Lab_Manual.pdf Directly**](./Lab_Manual.pdf) *(Right-click and select "Save link as...")*  
 > Or download via: **[GitHub Releases / Assets](../../releases)**
 
 ---
